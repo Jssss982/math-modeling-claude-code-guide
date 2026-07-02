@@ -1,0 +1,14 @@
+.claude/settings.local.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Common generated artifacts
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz

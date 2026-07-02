@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pdftotext *)",
+      "Bash(ffprobe *)",
+      "Bash(test -f *)",
+      "Bash(winget list *)"
+    ]
+  }
+}
